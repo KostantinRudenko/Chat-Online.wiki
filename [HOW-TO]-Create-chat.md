@@ -1,6 +1,8 @@
 ## Description
 This page describes HOW TO create chat in the application.
 
+## Instruction
+
 1. Run the application.
 2. Click _Create Chat!_ button
 
