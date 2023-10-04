@@ -1,3 +1,7 @@
+# Description
+Page to describe HOW TO connect to created chat in the application.
+## Instruction
+
 1. Run the application.
 2. Click on the _Connect to Chat!_ button.
 
