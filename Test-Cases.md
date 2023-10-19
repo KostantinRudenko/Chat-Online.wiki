@@ -1,5 +1,6 @@
 # Description
-This is page, that has link with test-cases in an excel-table. I recommend to read the rules to understand test-cases and reproduce bugs right.
+This is page, that has link with test-cases in an excel-table.
+
 **Warning**: All the instruction as such as how to run Radmin VPN, connection to different network or creating a new one via Radmin VPN and other, are described in Wiki pages!
 ## Link
 
